@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,6 +14,7 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- Header -->
@@ -38,9 +40,10 @@
         <div class="product-detail-card">
             <!-- Hình ảnh lớn -->
             <div class="detail-image-wrapper">
-                <img src="https://images.unsplash.com/photo-1542224566-6e85f2e6772f?q=80&w=1200&auto=format&fit=crop" alt="Sản phẩm" class="detail-image" id="detail-image">
+                <img src="https://images.unsplash.com/photo-1542224566-6e85f2e6772f?q=80&w=1200&auto=format&fit=crop"
+                    alt="Sản phẩm" class="detail-image" id="detail-image">
             </div>
-            
+
             <!-- Thông tin chi tiết -->
             <div class="detail-info">
                 <h2 class="detail-title" id="detail-title">Sản Phẩm 1</h2>
@@ -48,11 +51,14 @@
                 <div class="detail-desc" id="detail-desc">
                     <p>Đang tải thông tin sản phẩm...</p>
                 </div>
-                
+
                 <!-- Nút Quay lại / Tiếp tục mua sắm -->
                 <div class="back-btn">
-                    <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-arrow-left"></i> Quay lại danh sách</a>
-                    <button class="btn btn-primary" style="margin-left: 10px;" onclick="alert('Đã thêm sản phẩm vào giỏ hàng!')"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+                    <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-arrow-left"></i> Quay lại danh
+                        sách</a>
+                    <button class="btn btn-primary" style="margin-left: 10px;"
+                        onclick="alert('Đã thêm sản phẩm vào giỏ hàng!')"><i class="fa-solid fa-cart-shopping"></i> Thêm
+                        vào giỏ</button>
                 </div>
             </div>
         </div>
@@ -82,65 +88,51 @@
         </div>
     </footer>
 
-    <button id="toggle-mobile-btn" style="position: fixed; bottom: 20px; right: 20px; z-index: 1000; padding: 12px 24px; border-radius: 30px; background: var(--primary-color); color: white; border: none; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.3); font-weight: bold; transition: all 0.3s;">
-        <i class="fa-solid fa-mobile-screen"></i> Xem Mobile
-    </button>
-
     <script>
         // Toggle mobile menu
-        document.querySelector('.nav-icon').addEventListener('click', function() {
+        document.querySelector('.nav-icon').addEventListener('click', function () {
             document.querySelector('.nav-links').classList.toggle('show-menu');
         });
 
-        // Toggle mobile preview
-        document.getElementById('toggle-mobile-btn').addEventListener('click', function() {
-            document.body.classList.toggle('mobile-preview');
-            document.documentElement.classList.toggle('mobile-preview-html');
-            
-            if(document.body.classList.contains('mobile-preview')) {
-                this.innerHTML = '<i class="fa-solid fa-desktop"></i> Xem Desktop';
-            } else {
-                this.innerHTML = '<i class="fa-solid fa-mobile-screen"></i> Xem Mobile';
-            }
-        });
+
 
         // Dữ liệu sản phẩm mẫu (Product Database)
         const products = {
             1: {
-                title: "Sản Phẩm 1",
-                price: "$100",
-                image: "https://images.unsplash.com/photo-1542224566-6e85f2e6772f?q=80&w=1200&auto=format&fit=crop",
-                desc: "<p>Mô tả chi tiết sản phẩm 1. Phong cảnh tuyệt đẹp của núi non hùng vĩ mang đến cảm giác yên bình và thư thái. Bức ảnh được chụp vào thời điểm bình minh, với những tia nắng đầu tiên xuyên qua các đám mây, chiếu rọi lên những đỉnh núi phủ đầy tuyết trắng.</p><p>Sản phẩm này rất phù hợp để trang trí trong phòng khách, phòng làm việc, giúp không gian trở nên sang trọng và gần gũi với thiên nhiên hơn.</p>"
+                title: "iPhone 17 Pro Max 256GB | Chính hãng",
+                price: "36.990.000đ",
+                image: "https://cdn2.cellphones.com.vn/x/media/catalog/product/i/p/iphone-17-pro-max_3.jpg",
+                desc: "<p>Chính: 48MP khẩu độ ƒ/1.6 OIS hỗ trợ chụp 24MP hoặc 48MPS</p><p>Góc Siêu Rộng: 48MP khẩu độ ƒ/2.2 góc nhìn 120°</p><p>Telephoto: 48MP khẩu độ ƒ/2.8 OIS zoom quang học lên đến 8x</p>"
             },
             2: {
-                title: "Sản Phẩm 2",
-                price: "$120",
-                image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop",
-                desc: "<p>Mô tả sản phẩm 2. Khám phá vẻ đẹp lạnh lẽo và hùng vĩ của núi tuyết.</p><p>Bức tranh mang lại cảm giác hùng vĩ, bao la của thiên nhiên vùng băng giá. Rất thích hợp cho những ai yêu thích sự tĩnh lặng và kỳ vĩ.</p>"
+                title: "Samsung Galaxy S26 Ultra 12GB 256GB",
+                price: "30.490.000đ",
+                image: "https://cdn2.cellphones.com.vn/insecure/rs:fill:300:300/q:100/plain/https://cellphones.com.vn/media/catalog/product/s/a/samsung-galaxy-s26-ultra-1.jpg",
+                desc: "<p>Snapdragon 8 Elite Gen 5 dành cho Galaxy (3nm)</p>"
             },
             3: {
-                title: "Sản Phẩm 3",
-                price: "$90",
-                image: "https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=1200&auto=format&fit=crop",
-                desc: "<p>Mô tả sản phẩm 3. Hòa mình vào thiên nhiên với cảnh sắc tuyệt đẹp của ánh sáng kỳ ảo.</p><p>Mang cả thiên nhiên vào ngôi nhà của bạn với bức tranh này.</p>"
+                title: "OPPO Find X9 Ultra 12GB 512GB",
+                price: "48.990.000đ",
+                image: "https://cdn2.cellphones.com.vn/insecure/rs:fill:300:300/q:100/plain/https://cellphones.com.vn/media/catalog/product/d/i/dien-thoai-oppo-find-x9-ultra-cam-8.jpg",
+                desc: "<p>Tần số quét thích ứng 1-120Hz (tối đa 144Hz), 1.07 tỷ màu, 510 PPI, Độ sáng tối đa 1800 nits (HBM), 100% DCI-P3</p>"
             },
             4: {
-                title: "Sản Phẩm 4",
-                price: "$150",
-                image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1200&auto=format&fit=crop",
-                desc: "<p>Mô tả sản phẩm 4. Trải nghiệm không gian bao la của đồi núi xanh ngắt. Một cảm giác tự do bất tận.</p><p>Phù hợp để treo ở không gian rộng như sảnh chính hoặc phòng khách lớn.</p>"
+                title: "Samsung Galaxy S26 12GB 256GB",
+                price: "20.490.000đ",
+                image: "https://cdn2.cellphones.com.vn/insecure/rs:fill:358:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/s/a/samsung-galaxy-s26-10.jpg",
+                desc: "<p>Tần số quét: 1-120Hz</p><p>Độ sáng tối đa: 2600 nits</p>"
             },
             5: {
-                title: "Sản Phẩm 5",
-                price: "$85",
-                image: "https://images.unsplash.com/photo-1458668383970-8ddd3927deed?q=80&w=1200&auto=format&fit=crop",
-                desc: "<p>Mô tả sản phẩm 5. Cảnh hoàng hôn lãng mạn bên hồ nước trong xanh phản chiếu vẻ đẹp của bầu trời.</p><p>Bức tranh tạo cảm giác ấm cúng, thư giãn sau một ngày dài làm việc căng thẳng.</p>"
+                title: "Xiaomi 17 Ultra 5G 16GB 512GB",
+                price: "31.470.000đ",
+                image: "https://cdn2.cellphones.com.vn/insecure/rs:fill:358:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/d/i/dien-thoai-xiaomi-17-ultra-den.jpg",
+                desc: "<p>512 GB</p>"
             },
             6: {
-                title: "Sản Phẩm 6",
-                price: "$110",
-                image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200&auto=format&fit=crop",
-                desc: "<p>Mô tả sản phẩm 6. Bình minh trong khu rừng thông huyền bí đầy sương mù mang lại sức sống mới.</p><p>Một bức ảnh đầy nghệ thuật và chiều sâu cho không gian làm việc của bạn.</p>"
+                title: "Huawei Mate X7 16GB 512GB",
+                price: "42.990.000đ",
+                image: "https://cdn2.cellphones.com.vn/insecure/rs:fill:358:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/d/i/dien-thoai-huawei-mate-x7.jpg",
+                desc: "<p>Camera chính Ultra Lighting HDR 50MP (OIS, khẩu độ F1.49 - F4.0)</p><p>Camera góc siêu rộng 40MP</p><p>Camera telephoto macro 50MP (OIS)</p>"
             }
         };
 
@@ -162,4 +154,5 @@
         document.title = product.title + " - Trang Web Bán Hàng";
     </script>
 </body>
+
 </html>

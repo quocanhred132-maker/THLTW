@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,6 +14,7 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- Header -->
@@ -22,159 +24,222 @@
 
     <!-- Navigation Menu (1.1.2) -->
     <nav class="main-nav">
-        <div class="mobile-nav-title">Trang Chủ</div>
         <div class="nav-links">
             <a href="index.html" class="active">Trang chủ</a>
             <a href="index.html#products">Sản phẩm</a>
             <a href="index.html#footer">Liên hệ</a>
         </div>
-        <div class="nav-icon">
-            <i class="fa-solid fa-bars" style="color: #adb5bd; font-size: 1.5rem; cursor: pointer;"></i>
-        </div>
     </nav>
 
     <!-- Main Layout (1.1.1 - 2 Cột trên Desktop, 1 cột trên Mobile) -->
     <main class="container">
-        <!-- Cột Trái: Danh sách sản phẩm (1.1.3) -->
-        <section class="product-list" id="products">
-            <div class="product-grid">
-                <!-- Sản phẩm 1 -->
-                <article class="product-card">
-                    <a href="product-detail.html?id=1" class="product-link-wrapper">
-                        <img src="https://images.unsplash.com/photo-1542224566-6e85f2e6772f?q=80&w=600&auto=format&fit=crop" alt="Sản phẩm 1 - Phong cảnh núi non" class="product-image">
-                    </a>
-                    <div class="product-info">
-                        <h3 class="product-title">Sản Phẩm 1</h3>
-                        <p class="product-desc">Mô tả chi tiết sản phẩm 1. Phong cảnh tuyệt đẹp của núi non hùng vĩ.</p>
-                        <div class="product-price">Giá: $100</div>
-                        <a href="product-detail.html?id=1" class="btn btn-primary">Mua Ngay</a>
-                    </div>
-                </article>
+        <!-- Cột Trái -->
+        <div class="left-pane">
+            <!-- Khối 1: Slide quảng cáo chạy -->
+            <section class="ad-slider" id="adSlider">
+                <div class="slider-wrapper">
+                    <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:1036:450/q:100/plain/https://media-asset.cellphones.com.vn/dashboard-v1/manage-banner/s26-ultra-home-0525.png"
+                        alt="Quảng cáo 1" class="slide active">
+                    <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:1036:450/q:100/plain/https://media-asset.cellphones.com.vn/dashboard-v1/manage-banner/Oppofin%20x9%20ultra_oppen-home.png"
+                        alt="Quảng cáo 2" class="slide">
+                    <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:1036:450/q:100/plain/https://media-asset.cellphones.com.vn/dashboard-v1/iphone-17-pro-max_home_05_2026.png"
+                        alt="Quảng cáo 3" class="slide">
+                </div>
+                <button class="slider-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+                <button class="slider-btn next" onclick="moveSlide(1)">&#10095;</button>
+                <div class="slider-dots">
+                    <span class="dot active" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+            </section>
 
-                <!-- Sản phẩm 2 -->
-                <article class="product-card">
-                    <a href="product-detail.html?id=2" class="product-link-wrapper">
-                        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=600&auto=format&fit=crop" alt="Sản phẩm 2 - Cảnh núi tuyết" class="product-image">
-                    </a>
-                    <div class="product-info">
-                        <h3 class="product-title">Sản Phẩm 2</h3>
-                        <p class="product-desc">Mô tả sản phẩm 2. Khám phá vẻ đẹp lạnh lẽo và hùng vĩ của núi tuyết.</p>
-                        <div class="product-price">Giá: $120</div>
-                        <a href="product-detail.html?id=2" class="btn btn-primary">Mua Ngay</a>
-                    </div>
-                </article>
+            <!-- Khối 4: Trang chi tiết sản phẩm (3 sản phẩm / hàng) -->
+            <section class="product-list" id="products">
+                <div class="product-grid">
+                    <!-- Sản phẩm 1 -->
+                    <article class="product-card">
+                        <a href="product-detail.html?id=1" class="product-link-wrapper">
+                            <img src="https://cdn2.cellphones.com.vn/x/media/catalog/product/i/p/iphone-17-pro-max_3.jpg"
+                                alt="Sản phẩm 1 - Phong cảnh núi non" class="product-image">
+                        </a>
+                        <div class="product-info">
+                            <h3 class="product-title">iPhone 17 Pro Max 256GB | Chính hãng</h3>
+                            <p class="product-desc">Chính: 48MP khẩu độ ƒ/1.6 OIS hỗ trợ chụp 24MP hoặc 48MPS
+                                Góc Siêu Rộng: 48MP khẩu độ ƒ/2.2 góc nhìn 120°
+                                Telephoto: 48MP khẩu độ ƒ/2.8 OIS zoom quang học lên đến 8x
+                            </p>
+                            <div class="product-price">Giá: 36.990.000đ</div>
+                            <a href="product-detail.html?id=1" class="btn btn-primary">Mua Ngay</a>
+                        </div>
+                    </article>
 
-                <!-- Sản phẩm 3 -->
-                <article class="product-card">
-                    <a href="product-detail.html?id=3" class="product-link-wrapper">
-                        <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=600&auto=format&fit=crop" alt="Sản phẩm 3 - Phong cảnh thiên nhiên" class="product-image">
-                    </a>
-                    <div class="product-info">
-                        <h3 class="product-title">Sản Phẩm 3</h3>
-                        <p class="product-desc">Mô tả sản phẩm 3. Hòa mình vào thiên nhiên với cảnh sắc tuyệt đẹp.</p>
-                        <div class="product-price">Giá: $90</div>
-                        <a href="product-detail.html?id=3" class="btn btn-primary">Mua Ngay</a>
-                    </div>
-                </article>
+                    <!-- Sản phẩm 2 -->
+                    <article class="product-card">
+                        <a href="product-detail.html?id=2" class="product-link-wrapper">
+                            <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:300:300/q:100/plain/https://cellphones.com.vn/media/catalog/product/s/a/samsung-galaxy-s26-ultra-1.jpg"
+                                alt="Sản phẩm 2 - Cảnh núi tuyết" class="product-image">
+                        </a>
+                        <div class="product-info">
+                            <h3 class="product-title">Samsung Galaxy S26 Ultra 12GB 256GB</h3>
+                            <p class="product-desc">Snapdragon 8 Elite Gen 5 dành cho Galaxy (3nm)
+                            </p>
+                            <div class="product-price">Giá: 30.490.000đ</div>
+                            <a href="product-detail.html?id=2" class="btn btn-primary">Mua Ngay</a>
+                        </div>
+                    </article>
 
-                <!-- Sản phẩm 4 -->
-                <article class="product-card">
-                    <a href="product-detail.html?id=4" class="product-link-wrapper">
-                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=600&auto=format&fit=crop" alt="Sản phẩm 4 - Phong cảnh đồi núi" class="product-image">
-                    </a>
-                    <div class="product-info">
-                        <h3 class="product-title">Sản Phẩm 4</h3>
-                        <p class="product-desc">Mô tả sản phẩm 4. Trải nghiệm không gian bao la của đồi núi xanh ngắt.</p>
-                        <div class="product-price">Giá: $150</div>
-                        <a href="product-detail.html?id=4" class="btn btn-primary">Mua Ngay</a>
-                    </div>
-                </article>
+                    <!-- Sản phẩm 3 -->
+                    <article class="product-card">
+                        <a href="product-detail.html?id=3" class="product-link-wrapper">
+                            <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:300:300/q:100/plain/https://cellphones.com.vn/media/catalog/product/d/i/dien-thoai-oppo-find-x9-ultra-cam-8.jpg"
+                                alt="Sản phẩm 3 - Phong cảnh thiên nhiên" class="product-image">
+                        </a>
+                        <div class="product-info">
+                            <h3 class="product-title">OPPO Find X9 Ultra 12GB 512GB</h3>
+                            <p class="product-desc">Tần số quét thích ứng 1-120Hz (tối đa 144Hz), 1.07 tỷ màu, 510 PPI,
+                                Độ sáng tối đa 1800 nits (HBM), 100% DCI-P3
+                            </p>
+                            <div class="product-price">Giá: 48.990.000đ</div>
+                            <a href="product-detail.html?id=3" class="btn btn-primary">Mua Ngay</a>
+                        </div>
+                    </article>
 
-                <!-- Sản phẩm 5 -->
-                <article class="product-card">
-                    <a href="product-detail.html?id=5" class="product-link-wrapper">
-                        <img src="https://images.unsplash.com/photo-1458668383970-8ddd3927deed?q=80&w=600&auto=format&fit=crop" alt="Sản phẩm 5 - Phong cảnh hồ nước" class="product-image">
-                    </a>
-                    <div class="product-info">
-                        <h3 class="product-title">Sản Phẩm 5</h3>
-                        <p class="product-desc">Mô tả sản phẩm 5. Cảnh hoàng hôn lãng mạn bên hồ nước trong xanh.</p>
-                        <div class="product-price">Giá: $85</div>
-                        <a href="product-detail.html?id=5" class="btn btn-primary">Mua Ngay</a>
-                    </div>
-                </article>
+                    <!-- Sản phẩm 4 -->
+                    <article class="product-card">
+                        <a href="product-detail.html?id=4" class="product-link-wrapper">
+                            <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:358:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/s/a/samsung-galaxy-s26-10.jpg"
+                                alt="Sản phẩm 4 - Phong cảnh đồi núi" class="product-image">
+                        </a>
+                        <div class="product-info">
+                            <h3 class="product-title">Samsung Galaxy S26 12GB 256GB</h3>
+                            <p class="product-desc">Tần số quét: 1-120Hz
 
-                <!-- Sản phẩm 6 -->
-                <article class="product-card">
-                    <a href="product-detail.html?id=6" class="product-link-wrapper">
-                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=600&auto=format&fit=crop" alt="Sản phẩm 6 - Rừng thông" class="product-image">
-                    </a>
-                    <div class="product-info">
-                        <h3 class="product-title">Sản Phẩm 6</h3>
-                        <p class="product-desc">Mô tả sản phẩm 6. Bình minh trong khu rừng thông huyền bí đầy sương mù.</p>
-                        <div class="product-price">Giá: $110</div>
-                        <a href="product-detail.html?id=6" class="btn btn-primary">Mua Ngay</a>
-                    </div>
-                </article>
-            </div>
-        </section>
+                                Độ sáng tối đa: 2600 nits</p>
+                            <div class="product-price">Giá: 20.490.000đ</div>
+                            <a href="product-detail.html?id=4" class="btn btn-primary">Mua Ngay</a>
+                        </div>
+                    </article>
 
-        <!-- Cột Phải: Sidebar (1.1.4) -->
-        <aside class="sidebar">
-            <h3>Social Media</h3>
-            <div class="social-links">
-                <a href="https://facebook.com" target="_blank" class="social-link"><i class="fa-brands fa-facebook"></i> Facebook</a>
-                <a href="https://twitter.com" target="_blank" class="social-link"><i class="fa-brands fa-twitter"></i> Twitter</a>
-                <a href="https://instagram.com" target="_blank" class="social-link"><i class="fa-brands fa-instagram"></i> Instagram</a>
-                <a href="https://linkedin.com" target="_blank" class="social-link"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-            </div>
-        </aside>
+                    <!-- Sản phẩm 5 -->
+                    <article class="product-card">
+                        <a href="product-detail.html?id=5" class="product-link-wrapper">
+                            <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:358:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/d/i/dien-thoai-xiaomi-17-ultra-den.jpg"
+                                alt="Sản phẩm 5 - Phong cảnh hồ nước" class="product-image">
+                        </a>
+                        <div class="product-info">
+                            <h3 class="product-title">Xiaomi 17 Ultra 5G 16GB 512GB</h3>
+                            <p class="product-desc">512 GB
+                            </p>
+                            <div class="product-price">Giá: 31.470.000đ</div>
+                            <a href="product-detail.html?id=5" class="btn btn-primary">Mua Ngay</a>
+                        </div>
+                    </article>
+
+                    <!-- Sản phẩm 6 -->
+                    <article class="product-card">
+                        <a href="product-detail.html?id=6" class="product-link-wrapper">
+                            <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:358:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/d/i/dien-thoai-huawei-mate-x7.jpg"
+                                alt="Sản phẩm 6 - Rừng thông" class="product-image">
+                        </a>
+                        <div class="product-info">
+                            <h3 class="product-title">Huawei Mate X7 16GB 512GB</h3>
+                            <p class="product-desc">Camera chính Ultra Lighting HDR 50MP (OIS, khẩu độ F1.49 - F4.0)
+                                Camera góc siêu rộng 40MP
+                                Camera telephoto macro 50MP (OIS)</p>
+                            <div class="product-price">Giá: 42.990.000đ</div>
+                            <a href="product-detail.html?id=6" class="btn btn-primary">Mua Ngay</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Khối 3: Thông tin liên hệ (Footer của phần trái) -->
+            <section class="contact-info">
+                <h3>Thông Tin Liên Hệ</h3>
+                <p><i class="fa-solid fa-envelope"></i> Gmail: contact@trangwebbanhang.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Địa chỉ: 123 Đường Hutech, TP.HCM</p>
+                <p><i class="fa-solid fa-phone"></i> Điện thoại: 1900 1234</p>
+            </section>
+        </div>
+
+        <!-- Cột Phải -->
+        <div class="right-pane">
+            <!-- Khối 2: Trang quảng cáo hàng dọc -->
+            <aside class="vertical-ad-sidebar">
+                <a href="#" class="vertical-ad-link">
+                    <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:321:795/q:100/plain/https://media-asset.cellphones.com.vn/page_configs/01KQVKK76VJE27FEVV2Q0HQ0NR.png"
+                        alt="Quảng cáo dọc" class="vertical-ad-img">
+                </a>
+            </aside>
+        </div>
     </main>
 
-    <!-- Footer (1.1.5) -->
-    <footer class="site-footer" id="footer">
-        <div class="footer-grid">
-            <div class="footer-col">
-                <h4>Cột 1</h4>
-                <p>Thông tin giới thiệu về trang web bán hàng của chúng tôi. Cam kết chất lượng và uy tín.</p>
-            </div>
-            <div class="footer-col">
-                <h4>Cột 2</h4>
-                <ul>
-                    <li><a href="#">Chính sách bảo mật</a></li>
-                    <li><a href="#">Điều khoản sử dụng</a></li>
-                    <li><a href="#">Hướng dẫn mua hàng</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Cột 3</h4>
-                <p>Địa chỉ: 123 Đường Bán Hàng, Thành phố</p>
-                <p>Email: contact@trangwebbanhang.com</p>
-                <p>Hotline: 1900 1234</p>
-            </div>
-        </div>
-    </footer>
-
-    <button id="toggle-mobile-btn" style="position: fixed; bottom: 20px; right: 20px; z-index: 1000; padding: 12px 24px; border-radius: 30px; background: var(--primary-color); color: white; border: none; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.3); font-weight: bold; transition: all 0.3s;">
-        <i class="fa-solid fa-mobile-screen"></i> Xem Mobile
-    </button>
+    <!-- Footer đã được chuyển vào Khối 3 ở cột trái -->
 
     <script>
-        // Toggle mobile menu
-        document.querySelector('.nav-icon').addEventListener('click', function() {
-            document.querySelector('.nav-links').classList.toggle('show-menu');
-        });
+        // Lưu vị trí slide hiện tại (bắt đầu từ 1)
+        let slideIndex = 1;
+        // Lưu bộ hẹn giờ tự động chuyển slide
+        let slideInterval;
 
-        // Toggle mobile preview
-        document.getElementById('toggle-mobile-btn').addEventListener('click', function() {
-            document.body.classList.toggle('mobile-preview');
-            document.documentElement.classList.toggle('mobile-preview-html');
-            
-            if(document.body.classList.contains('mobile-preview')) {
-                this.innerHTML = '<i class="fa-solid fa-desktop"></i> Xem Desktop';
-            } else {
-                this.innerHTML = '<i class="fa-solid fa-mobile-screen"></i> Xem Mobile';
+        // Hàm chính để hiển thị slide theo vị trí n
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("slide"); // Lấy tất cả ảnh
+            let dots = document.getElementsByClassName("dot");     // Lấy tất cả dấu chấm
+
+            if (!slides.length) return; // Nếu không có ảnh thì dừng
+
+            // Xử lý vòng lặp khi bấm quá ảnh đầu hoặc cuối
+            if (n > slides.length) { slideIndex = 1 }
+            if (n < 1) { slideIndex = slides.length }
+
+            // Ẩn tất cả các ảnh và xóa trạng thái 'active'
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+                slides[i].classList.remove("active");
             }
+            // Xóa trạng thái 'active' của tất cả dấu chấm
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+
+            // Hiển thị ảnh hiện tại và đánh dấu 'active'
+            slides[slideIndex - 1].style.display = "block";
+            slides[slideIndex - 1].classList.add("active");
+            dots[slideIndex - 1].className += " active";
+        }
+
+        // Hàm chuyển slide khi bấm Tới/Lùi (n = 1 hoặc -1)
+        function moveSlide(n) {
+            showSlides(slideIndex += n);
+            resetInterval(); // Đặt lại thời gian để không bị nhảy đúp
+        }
+
+        // Hàm chuyển slide khi bấm vào dấu chấm
+        function currentSlide(n) {
+            showSlides(slideIndex = n);
+            resetInterval(); // Đặt lại thời gian
+        }
+
+        // Hàm khởi động lại bộ đếm tự động (3 giây chuyển 1 lần)
+        function resetInterval() {
+            clearInterval(slideInterval); // Xóa bộ đếm cũ
+            slideInterval = setInterval(function () {
+                moveSlide(1); // Tự động tới slide tiếp theo
+            }, 3000);
+        }
+
+        // Khi toàn bộ trang đã tải xong thì bắt đầu chạy slide
+        document.addEventListener("DOMContentLoaded", function () {
+            showSlides(slideIndex); // Hiện slide đầu tiên
+            // Bắt đầu đếm thời gian tự chuyển slide
+            slideInterval = setInterval(function () {
+                moveSlide(1);
+            }, 3000);
         });
     </script>
 </body>
+
 </html>
